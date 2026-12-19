@@ -1,10 +1,184 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>fernandesyuri33<title>
-  </head>
-  <body>
-    <h1>Hello World!</h1>
-  </body>
-</html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yuri Fernandes · DevOps &amp; fundador do nyxNI</title>
+  <meta name="description" content="Yuri Fernandes: DevOps sênior, vibecoder em formação e fundador do nyxNI, plataforma de atendimento por chat com IA.">
+  <meta property="og:title" content="Yuri Fernandes">
+  <meta property="og:description" content="DevOps sênior, vibecoder em formação e fundador do nyxNI.">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/212782767?v=4">
+  <meta property="og:url" content="https://fernandesyuri33.github.io/">
+  <meta name="theme-color" content="#0b0a14">
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/212782767?v=4&s=64">
+  <style>
+    :root {
+      --bg: #0b0a14;
+      --surface: #14121f;
+      --border: #262238;
+      --text: #ece9f6;
+      --muted: #9b96b0;
+      --accent: #b48cff;
+      --accent-2: #ff7ab6;
+      --radius: 14px;
+      color-scheme: dark;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(900px 500px at 85% -10%, rgba(180,140,255,.16), transparent 60%),
+        radial-gradient(700px 400px at -10% 20%, rgba(255,122,182,.08), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
 
+    header.hero { padding: 96px 0 64px; }
+    .avatar {
+      width: 96px; height: 96px; border-radius: 50%;
+      border: 2px solid var(--border);
+      box-shadow: 0 0 0 6px rgba(180,140,255,.08);
+    }
+    h1 {
+      font-size: clamp(2.4rem, 6vw, 3.6rem);
+      line-height: 1.1; margin: 28px 0 12px; letter-spacing: -0.02em;
+    }
+    .role { font-size: 1.15rem; color: var(--muted); margin: 0 0 8px; }
+    .grad {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      font-weight: 700;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 18px; border-radius: 999px; text-decoration: none;
+      font-weight: 600; font-size: .95rem; border: 1px solid var(--border);
+      background: var(--surface); transition: border-color .15s, transform .15s;
+    }
+    .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .btn.primary {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      color: #120d1f; border-color: transparent;
+    }
+    .btn svg { width: 18px; height: 18px; }
+
+    section { padding: 40px 0; }
+    h2 {
+      font-size: .8rem; text-transform: uppercase; letter-spacing: .14em;
+      color: var(--muted); margin: 0 0 20px; font-weight: 600;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 28px;
+    }
+    .feature h3 { margin: 0 0 8px; font-size: 1.6rem; letter-spacing: -0.01em; }
+    .feature p { color: var(--muted); margin: 0 0 20px; max-width: 62ch; }
+    .feature ul { margin: 0 0 24px; padding-left: 20px; color: var(--muted); }
+    .feature li { margin: 4px 0; }
+    .feature li strong { color: var(--text); font-weight: 600; }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .chips li {
+      font-size: .85rem; padding: 4px 12px; border-radius: 999px;
+      border: 1px solid var(--border); color: var(--text); background: rgba(255,255,255,.02);
+    }
+
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .grid .card { padding: 22px; }
+    .grid h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .grid p { margin: 0; color: var(--muted); font-size: .95rem; }
+
+    a.project { text-decoration: none; display: block; transition: border-color .15s, transform .15s; }
+    a.project:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .lang { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; font-size: .8rem; color: var(--muted); }
+    .dot { width: 10px; height: 10px; border-radius: 50%; }
+
+    footer { padding: 56px 0 64px; color: var(--muted); font-size: .9rem; }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/212782767?v=4&s=192" alt="Avatar do Yuri Fernandes" width="96" height="96">
+      <h1>Oi, eu sou o Yuri.</h1>
+      <p class="role">DevOps sênior e vibecoder em formação.</p>
+      <p class="role">Orgulhosamente fundador e desenvolvedor do <span class="grad">nyxNI</span>.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://nyxni.com" target="_blank" rel="noopener">Conheça o nyxNI →</a>
+        <a class="btn" href="https://github.com/fernandesyuri33" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </header>
+
+    <section>
+      <h2>O que estou construindo</h2>
+      <div class="card feature">
+        <h3><span class="grad">nyxNI</span></h3>
+        <p>Plataforma de atendimento por chat com IA para empresas. A IA responde os clientes no site e a equipe assume a conversa quando precisa.</p>
+        <ul>
+          <li><strong>Widget</strong> que se embute em qualquer site</li>
+          <li><strong>Painel</strong> para a equipe acompanhar e assumir as conversas</li>
+          <li><strong>API event-sourced</strong> rodando serverless na AWS, com a infra toda em Terraform</li>
+        </ul>
+        <ul class="chips" aria-label="Stack do nyxNI">
+          <li>TypeScript</li><li>React</li><li>Node.js</li><li>PostgreSQL</li>
+          <li>AWS</li><li>Terraform</li><li>Nx</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>O que eu faço</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>☁️ Infra &amp; DevOps</h3>
+          <p>Cloud na AWS, infraestrutura como código, pipelines de CI/CD e sistemas que aguentam produção.</p>
+        </div>
+        <div class="card">
+          <h3>🧱 Produto de ponta a ponta</h3>
+          <p>Do banco ao front: APIs em Node e TypeScript, interfaces em React, deploy e monitoramento.</p>
+        </div>
+        <div class="card">
+          <h3>🤖 Vibecoding</h3>
+          <p>Construindo software junto com IA: agentes, LLMs no produto e muita automação do dia a dia.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Outros projetos</h2>
+      <div class="grid">
+        <a class="card project" href="https://github.com/fernandesyuri33/chat-observatorio-turismo" target="_blank" rel="noopener">
+          <h3>chat-observatorio-turismo</h3>
+          <p>Interface conversacional que transforma perguntas em linguagem natural em ações num dashboard de turismo.</p>
+          <span class="lang"><span class="dot" style="background:#3178c6"></span>TypeScript</span>
+        </a>
+        <a class="card project" href="https://github.com/fernandesyuri33/noise-suppressor" target="_blank" rel="noopener">
+          <h3>noise-suppressor</h3>
+          <p>App de supressão de ruído de áudio em C++ com JUCE.</p>
+          <span class="lang"><span class="dot" style="background:#f34b7d"></span>C++</span>
+        </a>
+        <a class="card project" href="https://github.com/fernandesyuri33/my-first-balatro-mod" target="_blank" rel="noopener">
+          <h3>my-first-balatro-mod</h3>
+          <p>Meu primeiro mod de Balatro, em Lua: experimentando a API de modding do jogo.</p>
+          <span class="lang"><span class="dot" style="background:#6b7fe0"></span>Lua</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>Yuri Fernandes · <a href="https://nyxni.com" target="_blank" rel="noopener">nyxni.com</a> · <a href="https://github.com/fernandesyuri33" target="_blank" rel="noopener">github.com/fernandesyuri33</a></p>
+    </footer>
+  </div>
+</body>
+</html>
